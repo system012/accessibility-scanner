@@ -1,0 +1,1 @@
+export { ScanHistoryPage } from "./ScanHistoryPage";

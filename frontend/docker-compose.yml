@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: accessibility-frontend-prod
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.production
+    depends_on:
+      - backend
+    restart: unless-stopped

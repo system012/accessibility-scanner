@@ -1,0 +1,1 @@
+export { ScanDetailsPage } from "./ScanDetailsPage";
